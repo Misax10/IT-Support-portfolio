@@ -100,12 +100,13 @@ AOS.init({
 
   document.addEventListener("DOMContentLoaded", function () {
     new Typed(".typing-role", {
-      strings: ["Technical Support Engineer at iTechwx"],
-      typeSpeed: 40,
-      backSpeed: 40,
-      loop: false,
+      strings: [" Senior Technical Support Engineer at iTechwx"],
+      typeSpeed: 30,
+      backSpeed: 30,
+      loop: true,
       showCursor: true,
       cursorChar: "|"
+  
     });
   });
 
