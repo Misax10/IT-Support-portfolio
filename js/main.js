@@ -99,16 +99,23 @@ if (window.AOS) {
     });
   }
 
-  // Typing headline
-  if (window.Typed && document.querySelector(".typing-role")) {
-    new Typed(".typing-role", {
-      strings: [" Senior Technical Support Engineer at iTechwx"],
-      typeSpeed: 30,
-      backSpeed: 30,
-      loop: true,
-      showCursor: true,
-      cursorChar: "|"
-    });
+  // Typing headline (Typed.js is loaded after this script in the HTML pages).
+  const initTypingHeadline = () => {
+    if (window.Typed && document.querySelector(".typing-role")) {
+      new Typed(".typing-role", {
+        strings: [" Senior Technical Support Engineer at iTechwx"],
+        typeSpeed: 30,
+        backSpeed: 30,
+        loop: true,
+        showCursor: true,
+        cursorChar: "|"
+      });
+    }
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initTypingHeadline, { once: true });
+  } else {
+    initTypingHeadline();
   }
 
   // Resume QR codes
