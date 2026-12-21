@@ -1,6 +1,10 @@
 // ===============================
 // Portfolio interactions
 // ===============================
+if (window.AOS) {
+  AOS.init({ duration: 850, once: true, offset: 70 });
+}
+
 (() => {
   const html = document.documentElement;
   const toggleBtn = document.getElementById("theme-toggle");
