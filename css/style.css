@@ -283,3 +283,37 @@ body footer {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Power Platform identity label and accent-colored name */
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0 0 24px;
+  color: var(--accent);
+  font-size: .76rem;
+  line-height: 1.4;
+  font-weight: 800;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+.hero-status-dot {
+  display: inline-block;
+  flex: 0 0 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #39c99a;
+  box-shadow: 0 0 0 5px rgba(57, 201, 154, .12), 0 0 14px rgba(57, 201, 154, .45);
+}
+.hero-title {
+  color: var(--accent);
+}
+@media (max-width: 700px) {
+  .hero-eyebrow {
+    justify-content: center;
+    margin-bottom: 20px;
+    font-size: .68rem;
+    letter-spacing: .13em;
+  }
+}
