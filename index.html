@@ -920,16 +920,6 @@
 
 <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 <script>
-  QRCode.toCanvas(document.getElementById("resumeQR"), "https://misax10.github.io/IT-Support-portfolio/Khoa_Diep_CV_English_Version.pdf", {
-    width: 80,
-    margin: 1,
-    color: {
-      dark: "#1f2937", // Tailwind primary dark gray
-      light: "#ffffff"
-    }
-  });
-</script>
-<script>
   function downloadCV(fileUrl, lang = 'en') {
     const bar = document.getElementById(`cv-bar-${lang}`);
     const container = document.getElementById(`cv-progress-${lang}`);
