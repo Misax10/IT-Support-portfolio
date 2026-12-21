@@ -57,45 +57,56 @@
 
   <body
     class="bg-light dark:bg-gray-900 dark:text-white transition-all duration-300">
-<header class="relative bg-gradient-to-r from-primary via-secondary to-primary text-white py-14 shadow-xl"
-  data-aos="fade-down">
-
-  <!-- Language Switcher Flags (Top Right) -->
-  <div class="absolute right-6 top-6 sm:right-10 sm:top-10 flex gap-2 sm:gap-3 z-10">
-    <a href="index.html" title="English">
-      <img src="https://flagcdn.com/us.svg" alt="English"
-        class="w-12 h-12  border-white shadow hover:scale-110 transition" />
-    </a>
-    <a href="index-vi.html" title="Tiếng Việt">
-      <img src="https://flagcdn.com/vn.svg" alt="Vietnamese"
-        class="w-12 h-12  border-white shadow hover:scale-110 transition" />
-    </a>
+  <div id="top"></div>
+  <nav class="site-nav sticky top-0 z-50" aria-label="Điều hướng chính">
+  <div class="site-nav-inner">
+    <a class="brand-mark" href="#top" aria-label="KD. home">KD<span>.</span></a>
+    <div class="nav-links"><a href="#summary">Giới thiệu</a>
+      <a href="#education">Học vấn</a>
+      <a href="#work">Kinh nghiệm</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#projects">Dự án</a>
+      <a href="#skills">Kỹ năng</a>
+      <a href="#contact">Liên hệ</a></div>
+    <div class="nav-actions">
+      <div class="language-switch" role="group" aria-label="Language">
+        <a href="index.html" lang-switch="en" class="" >EN</a>
+        <a href="index-vi.html" lang-switch="vi" class="active" aria-current="page">VN</a>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme">
+        <i class="fas fa-moon theme-icon-dark" aria-hidden="true"></i>
+        <i class="fas fa-sun theme-icon-light" aria-hidden="true"></i>
+      </button>
+    </div>
   </div>
+ </nav>
 
-  <!-- Main Header Content -->
-  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between px-6 md:px-10 gap-10">
+<header class="hero-header"
+  data-aos="fade-down"><!-- Main Header Content -->
+  <div class="hero-inner">
 
     <!-- Left Side: Name + Role -->
-    <div class="text-left">
-      <h1 class="text-6xl sm:text-7xl font-extrabold leading-tight" style="font-family: 'Playfair Display', serif;">
+    <div class="hero-copy">
+      <p class="hero-eyebrow"><span class="hero-status-dot" aria-hidden="true"></span> MICROSOFT POWER PLATFORM · DYNAMICS 365</p>
+      <h1 class="hero-title" style="font-family: 'Playfair Display', serif;">
         Khoa Diệp
       </h1>
 
-      <p class="text-2xl mt-4 font-semibold">
+      <p class="hero-role">
         <span class="typing-role"></span>
       </p>
 
-      <p class="text-xl mt-2 font-medium italic text-gray-200">
+      <p class="hero-tagline">
         Helping people solve tech issues with clarity and care.
       </p>
     </div>
 
     <!-- Right Side: Profile + Contact -->
-    <div class="flex flex-col items-center">
+    <div class="hero-profile">
       <img src="assets/profile_picture.jpeg" alt="Khoa Diep"
-        class="w-60 h-60 rounded-full border-4 border-white shadow-xl hover:shadow-blue-400 transition duration-500 animate-glow" />
+        class="hero-avatar" />
 
-      <p class="text-lg mt-4 text-gray-300 text-center">
+      <p class="hero-contact">
         📍 Thành Phố Hồ Chí Minh, Vietnam<br />
         ✉️ <a href="mailto:khoadiep99@gmail.com" class="underline hover:text-accent">khoadiep99@gmail.com</a><br />
         <a href="https://www.linkedin.com/in/khoa-diep-7b2842200/" target="_blank"
@@ -107,62 +118,7 @@
     </div>
 
   </div>
-</header>
-
-
-    <nav
-      class="bg-gradient-to-r from-secondary via-gray-800 to-secondary bg-opacity-90 backdrop-blur-md shadow-xl sticky top-0 z-50 border-b border-gray-700">
-      <div
-        class="max-w-5xl mx-auto px-6 flex justify-center space-x-6 py-3 text-md sm:text-base font-medium tracking-wide text-white">
-        <a href="#summary" class="relative group">
-          <span class="group-hover:text-accent transition duration-300"
-            >Giới Thiệu Bản Thân</span
-          >
-          <span
-            class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
-        </a>
-        <a href="#education" class="relative group">
-          <span class="group-hover:text-accent transition duration-300"
-            >Học Vấn</span
-          >
-          <span
-            class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
-        </a>
-        <a href="#work" class="relative group">
-          <span class="group-hover:text-accent transition duration-300"
-            >Lịch Sử Làm Việc</span
-          >
-          <span
-            class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
-        </a>
-
-        <a href="#timeline" class="relative group">
-          <span class="group-hover:text-accent transition duration-300">Timeline</span>
-          <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
-      </a>        
-        <a href="#projects" class="relative group">
-          <span class="group-hover:text-accent transition duration-300"
-            >Dự Án</span
-          >
-          <span
-            class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
-        </a>
-        <a href="#skills" class="relative group">
-          <span class="group-hover:text-accent transition duration-300"
-            >Kỹ Năng Chuyên Môn</span
-          >
-          <span
-            class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
-        </a>
-
-        <a href="#contact" class="relative group">
-      <span class="group-hover:text-accent transition duration-300">Liên Hệ</span>
-      <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full"></span>
-    </a>
-      </div>
-    </nav>
-
-    <section
+</header><section
       id="summary"
       class="bg-white max-w-4xl mx-auto mt-10 p-10 rounded-lg shadow-xl"
       data-aos="fade-up">
@@ -803,16 +759,6 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-<script>
-  QRCode.toCanvas(document.getElementById("resumeQR"), "https://misax10.github.io/IT-Support-portfolio/Khoa_Diep_CV_English_Version.pdf", {
-    width: 80,
-    margin: 1,
-    color: {
-      dark: "#1f2937", // Tailwind primary dark gray
-      light: "#ffffff"
-    }
-  });
-</script>
 <script>
   function downloadCV(fileUrl, lang = 'en') {
     const bar = document.getElementById(`cv-bar-${lang}`);
