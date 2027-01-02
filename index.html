@@ -69,6 +69,7 @@
       <a href="#work">Experience</a>
       <a href="#timeline">Timeline</a>
       <a href="#projects">Projects</a>
+      <a href="#case-studies">Case Studies</a>
       <a href="#tech_skills">Expertise</a>
       <a href="#contact">Contact</a></div>
     <div class="nav-actions">
@@ -609,7 +610,81 @@
 </section>
 
     
-    <section
+    
+<section id="case-studies" class="bg-white max-w-5xl mx-auto mt-10 p-6 md:p-10 rounded-lg shadow-xl" data-aos="fade-up">
+  <div class="mb-7">
+    <p class="text-sm font-semibold tracking-wider text-blue-600 dark:text-blue-300 uppercase">Technical Knowledge & Problem Solving</p>
+    <h2 class="text-2xl font-bold border-b pb-3 border-gray-200 mb-3">Technical Case Studies</h2>
+    <p class="text-md text-gray-600 dark:text-gray-300">Practical troubleshooting scenarios covering Microsoft Power Platform, Dynamics 365, and Dataverse. Each case outlines the symptoms, investigation approach, likely cause, and recommended resolution.</p>
+    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">These are illustrative, sanitized technical scenarios for learning purposes—not descriptions of identifiable customer cases.</p>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-5">
+    <article class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-5">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-300">Dataverse · API</span>
+        <i class="fas fa-gauge-high text-xl text-blue-600 dark:text-blue-300" aria-hidden="true"></i>
+      </div>
+      <h3 class="text-lg font-bold mb-2">Dataverse API Service Protection Limits</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Intermittent request failures or throttling when an application or integration sends a high volume of Dataverse requests.</p>
+      <details class="border-t border-gray-200 dark:border-gray-600 pt-3">
+        <summary class="cursor-pointer font-semibold text-sm text-blue-700 dark:text-blue-300">Explore the case study</summary>
+        <div class="space-y-3 mt-3 text-sm">
+          <div><h4 class="font-bold">Problem</h4><p class="text-gray-600 dark:text-gray-300">Users or integrations receive throttling responses, commonly HTTP 429, during periods of heavy request activity.</p></div>
+          <div><h4 class="font-bold">Investigation</h4><p class="text-gray-600 dark:text-gray-300">Review response codes and headers, request volume, concurrency, execution patterns, and whether multiple clients share the same application identity.</p></div>
+          <div><h4 class="font-bold">Likely cause</h4><p class="text-gray-600 dark:text-gray-300">The workload exceeds Dataverse service protection thresholds for request volume, concurrent requests, or execution time.</p></div>
+          <div><h4 class="font-bold">Recommended resolution</h4><p class="text-gray-600 dark:text-gray-300">Honor the <code>Retry-After</code> response header, use exponential backoff where appropriate, reduce unnecessary calls, batch operations carefully, and control concurrency.</p></div>
+          <div><h4 class="font-bold">Key takeaway</h4><p class="text-gray-600 dark:text-gray-300">Treat throttling as a signal to improve request behavior—not as an error to retry immediately in a tight loop.</p></div>
+        </div>
+      </details>
+    </article>
+
+    <article class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-5">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-wide text-purple-700 dark:text-purple-300">Dataverse · Solutions</span>
+        <i class="fas fa-box-open text-xl text-purple-600 dark:text-purple-300" aria-hidden="true"></i>
+      </div>
+      <h3 class="text-lg font-bold mb-2">Solution Import: Connection Reference Access</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">A solution import fails with a permission-related message referencing a Connection Reference record.</p>
+      <details class="border-t border-gray-200 dark:border-gray-600 pt-3">
+        <summary class="cursor-pointer font-semibold text-sm text-blue-700 dark:text-blue-300">Explore the case study</summary>
+        <div class="space-y-3 mt-3 text-sm">
+          <div><h4 class="font-bold">Problem</h4><p class="text-gray-600 dark:text-gray-300">The import reports a missing <code>WriteAccess</code> privilege or insufficient access to a Connection Reference record.</p></div>
+          <div><h4 class="font-bold">Investigation</h4><p class="text-gray-600 dark:text-gray-300">Identify the importing user or service principal, inspect its Dataverse security roles, and check ownership and access to the referenced connection reference.</p></div>
+          <div><h4 class="font-bold">Likely cause</h4><p class="text-gray-600 dark:text-gray-300">The importing identity does not have the required privilege or record-level access to update the Connection Reference in the target environment.</p></div>
+          <div><h4 class="font-bold">Recommended resolution</h4><p class="text-gray-600 dark:text-gray-300">Grant only the necessary privileges and record access, verify connection reference mappings and connection ownership, then retry the import using the intended deployment identity.</p></div>
+          <div><h4 class="font-bold">Key takeaway</h4><p class="text-gray-600 dark:text-gray-300">A solution import can depend on both solution components and the target environment's security and connection configuration.</p></div>
+        </div>
+      </details>
+    </article>
+
+    <article class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-5 md:col-span-2">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-wide text-green-700 dark:text-green-300">Power Automate · Data</span>
+        <i class="fas fa-arrows-rotate text-xl text-green-600 dark:text-green-300" aria-hidden="true"></i>
+      </div>
+      <h3 class="text-lg font-bold mb-2">Power Automate: Handling Null File Content</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">A flow fails when converting file content with <code>base64ToBinary()</code> because the input is null or is not a valid string.</p>
+      <details class="border-t border-gray-200 dark:border-gray-600 pt-3">
+        <summary class="cursor-pointer font-semibold text-sm text-blue-700 dark:text-blue-300">Explore the case study</summary>
+        <div class="grid md:grid-cols-2 gap-4 mt-3 text-sm">
+          <div class="space-y-3">
+            <div><h4 class="font-bold">Problem</h4><p class="text-gray-600 dark:text-gray-300">A file-processing action fails because the expression receives a null value for the file content, such as an empty <code>documentbody</code>.</p></div>
+            <div><h4 class="font-bold">Investigation</h4><p class="text-gray-600 dark:text-gray-300">Inspect the failed run's inputs and outputs, confirm the source record and column values, and check whether the preceding action returned a file-content payload.</p></div>
+            <div><h4 class="font-bold">Likely cause</h4><p class="text-gray-600 dark:text-gray-300">The flow assumes file content is always present, but the source record or previous action can return null or an unexpected data shape.</p></div>
+          </div>
+          <div class="space-y-3">
+            <div><h4 class="font-bold">Recommended resolution</h4><p class="text-gray-600 dark:text-gray-300">Validate that content exists before conversion, handle empty values with a condition, and confirm the correct Dataverse column or action output is being referenced.</p></div>
+            <div><h4 class="font-bold">Example guard</h4><pre class="bg-gray-900 text-green-300 rounded-lg p-3 overflow-x-auto text-xs"><code>not(empty(outputs('Get_file')?['body/documentbody']))</code></pre><p class="text-gray-500 dark:text-gray-400 text-xs mt-1">Adjust the action and property names to match the flow.</p></div>
+            <div><h4 class="font-bold">Key takeaway</h4><p class="text-gray-600 dark:text-gray-300">Validate connector outputs and nullability before applying conversion expressions.</p></div>
+          </div>
+        </div>
+      </details>
+    </article>
+  </div>
+</section>
+
+<section
       id="tech_skills"
       class="bg-white max-w-4xl mx-auto mt-10 p-10 rounded-lg shadow-xl"
       data-aos="fade-right">
@@ -879,6 +954,7 @@
         <h4 class="text-lg font-semibold mt-6 mb-2">🔗 Quick Links</h4>
 <ul class="flex flex-wrap gap-x-4 gap-y-1 text-md">
   <li class="w-1/2"><a href="#projects" class="hover:underline">Projects</a></li>
+  <li class="w-1/2"><a href="#case-studies" class="hover:underline">Case Studies</a></li>
   <li class="w-1/2"><a href="#tech_skills" class="hover:underline">Skills</a></li>
   <li class="w-1/2"><a href="#contact" class="hover:underline">Contact</a></li>
   <li class="w-1/2"><a href="#education" class="hover:underline">Education</a></li>
