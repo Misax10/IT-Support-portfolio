@@ -66,6 +66,7 @@
       <a href="#work">Kinh nghiệm</a>
       <a href="#timeline">Timeline</a>
       <a href="#projects">Dự án</a>
+      <a href="#case-studies">Tình huống kỹ thuật</a>
       <a href="#skills">Kỹ năng</a>
       <a href="#contact">Liên hệ</a></div>
     <div class="nav-actions">
@@ -486,7 +487,81 @@
 </section>
 
     
-    <section id="skills" class="bg-white max-w-4xl mx-auto mt-10 p-10 rounded-lg shadow-xl" data-aos="fade-right">
+    
+<section id="case-studies" class="bg-white max-w-5xl mx-auto mt-10 p-6 md:p-10 rounded-lg shadow-xl" data-aos="fade-up">
+  <div class="mb-7">
+    <p class="text-sm font-semibold tracking-wider text-blue-600 dark:text-blue-300 uppercase">Kiến thức kỹ thuật & Giải quyết vấn đề</p>
+    <h2 class="text-2xl font-bold border-b pb-3 border-gray-200 mb-3">Tình huống kỹ thuật tiêu biểu</h2>
+    <p class="text-md text-gray-600 dark:text-gray-300">Các tình huống xử lý sự cố thực tế theo hướng minh họa trong Microsoft Power Platform, Dynamics 365 và Dataverse. Mỗi bài trình bày dấu hiệu, cách điều tra, nguyên nhân có thể xảy ra và hướng xử lý đề xuất.</p>
+    <p class="text-xs text-gray-500 dark:text-gray-400 mt-2">Đây là các tình huống kỹ thuật đã được khái quát hóa và ẩn thông tin để phục vụ học tập, không mô tả các ca hỗ trợ khách hàng có thể nhận diện.</p>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-5">
+    <article class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-5">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-wide text-blue-700 dark:text-blue-300">Dataverse · API</span>
+        <i class="fas fa-gauge-high text-xl text-blue-600 dark:text-blue-300" aria-hidden="true"></i>
+      </div>
+      <h3 class="text-lg font-bold mb-2">Giới hạn bảo vệ dịch vụ API Dataverse</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Yêu cầu API bị lỗi gián đoạn hoặc bị giới hạn khi ứng dụng hay hệ thống tích hợp gửi số lượng lớn yêu cầu đến Dataverse.</p>
+      <details class="border-t border-gray-200 dark:border-gray-600 pt-3">
+        <summary class="cursor-pointer font-semibold text-sm text-blue-700 dark:text-blue-300">Xem chi tiết tình huống</summary>
+        <div class="space-y-3 mt-3 text-sm">
+          <div><h4 class="font-bold">Vấn đề</h4><p class="text-gray-600 dark:text-gray-300">Người dùng hoặc hệ thống tích hợp nhận phản hồi giới hạn truy cập, thường là HTTP 429, trong thời điểm có nhiều yêu cầu.</p></div>
+          <div><h4 class="font-bold">Điều tra</h4><p class="text-gray-600 dark:text-gray-300">Kiểm tra mã phản hồi và header, lưu lượng yêu cầu, mức độ đồng thời, cách thực thi và khả năng nhiều ứng dụng dùng chung một danh tính.</p></div>
+          <div><h4 class="font-bold">Nguyên nhân có thể</h4><p class="text-gray-600 dark:text-gray-300">Khối lượng công việc vượt ngưỡng bảo vệ dịch vụ Dataverse về số lượng yêu cầu, yêu cầu đồng thời hoặc thời gian thực thi.</p></div>
+          <div><h4 class="font-bold">Hướng xử lý đề xuất</h4><p class="text-gray-600 dark:text-gray-300">Tuân thủ header phản hồi <code>Retry-After</code>, áp dụng exponential backoff phù hợp, giảm các yêu cầu không cần thiết, cân nhắc batch và kiểm soát mức độ đồng thời.</p></div>
+          <div><h4 class="font-bold">Bài học</h4><p class="text-gray-600 dark:text-gray-300">Xem throttling là tín hiệu cần tối ưu cách gửi yêu cầu, không nên gửi lại liên tục ngay lập tức trong vòng lặp.</p></div>
+        </div>
+      </details>
+    </article>
+
+    <article class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-5">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-wide text-purple-700 dark:text-purple-300">Dataverse · Solutions</span>
+        <i class="fas fa-box-open text-xl text-purple-600 dark:text-purple-300" aria-hidden="true"></i>
+      </div>
+      <h3 class="text-lg font-bold mb-2">Import Solution: Quyền truy cập Connection Reference</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Quá trình import solution thất bại với thông báo liên quan đến quyền trên bản ghi Connection Reference.</p>
+      <details class="border-t border-gray-200 dark:border-gray-600 pt-3">
+        <summary class="cursor-pointer font-semibold text-sm text-blue-700 dark:text-blue-300">Xem chi tiết tình huống</summary>
+        <div class="space-y-3 mt-3 text-sm">
+          <div><h4 class="font-bold">Vấn đề</h4><p class="text-gray-600 dark:text-gray-300">Thông báo import đề cập đến quyền <code>WriteAccess</code> còn thiếu hoặc không đủ quyền truy cập bản ghi Connection Reference.</p></div>
+          <div><h4 class="font-bold">Điều tra</h4><p class="text-gray-600 dark:text-gray-300">Xác định người dùng hoặc service principal thực hiện import, kiểm tra security role Dataverse, quyền sở hữu và quyền truy cập bản ghi Connection Reference.</p></div>
+          <div><h4 class="font-bold">Nguyên nhân có thể</h4><p class="text-gray-600 dark:text-gray-300">Danh tính thực hiện import không có privilege cần thiết hoặc không có quyền ở cấp bản ghi để cập nhật Connection Reference trong môi trường đích.</p></div>
+          <div><h4 class="font-bold">Hướng xử lý đề xuất</h4><p class="text-gray-600 dark:text-gray-300">Cấp đúng privilege và quyền truy cập bản ghi cần thiết, kiểm tra mapping Connection Reference và chủ sở hữu connection, sau đó thử import lại bằng danh tính triển khai phù hợp.</p></div>
+          <div><h4 class="font-bold">Bài học</h4><p class="text-gray-600 dark:text-gray-300">Import solution phụ thuộc cả component trong solution lẫn cấu hình bảo mật và connection của môi trường đích.</p></div>
+        </div>
+      </details>
+    </article>
+
+    <article class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-5 md:col-span-2">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-wide text-green-700 dark:text-green-300">Power Automate · Dữ liệu</span>
+        <i class="fas fa-arrows-rotate text-xl text-green-600 dark:text-green-300" aria-hidden="true"></i>
+      </div>
+      <h3 class="text-lg font-bold mb-2">Power Automate: Xử lý nội dung tệp rỗng (null)</h3>
+      <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Flow gặp lỗi khi chuyển đổi nội dung tệp bằng <code>base64ToBinary()</code> do dữ liệu đầu vào là null hoặc không phải chuỗi hợp lệ.</p>
+      <details class="border-t border-gray-200 dark:border-gray-600 pt-3">
+        <summary class="cursor-pointer font-semibold text-sm text-blue-700 dark:text-blue-300">Xem chi tiết tình huống</summary>
+        <div class="grid md:grid-cols-2 gap-4 mt-3 text-sm">
+          <div class="space-y-3">
+            <div><h4 class="font-bold">Vấn đề</h4><p class="text-gray-600 dark:text-gray-300">Một action xử lý tệp thất bại vì expression nhận giá trị null, chẳng hạn cột <code>documentbody</code> không có dữ liệu.</p></div>
+            <div><h4 class="font-bold">Điều tra</h4><p class="text-gray-600 dark:text-gray-300">Kiểm tra input và output của lần chạy lỗi, xác nhận bản ghi nguồn và giá trị cột, đồng thời kiểm tra action trước đó có trả về nội dung tệp hay không.</p></div>
+            <div><h4 class="font-bold">Nguyên nhân có thể</h4><p class="text-gray-600 dark:text-gray-300">Flow giả định nội dung tệp luôn tồn tại, trong khi bản ghi nguồn hoặc action trước đó có thể trả về null hay cấu trúc dữ liệu khác dự kiến.</p></div>
+          </div>
+          <div class="space-y-3">
+            <div><h4 class="font-bold">Hướng xử lý đề xuất</h4><p class="text-gray-600 dark:text-gray-300">Kiểm tra dữ liệu có tồn tại trước khi chuyển đổi, xử lý giá trị rỗng bằng condition và xác nhận đang tham chiếu đúng cột Dataverse hoặc output của action.</p></div>
+            <div><h4 class="font-bold">Ví dụ điều kiện kiểm tra</h4><pre class="bg-gray-900 text-green-300 rounded-lg p-3 overflow-x-auto text-xs"><code>not(empty(outputs('Get_file')?['body/documentbody']))</code></pre><p class="text-gray-500 dark:text-gray-400 text-xs mt-1">Điều chỉnh tên action và thuộc tính cho khớp với flow thực tế.</p></div>
+            <div><h4 class="font-bold">Bài học</h4><p class="text-gray-600 dark:text-gray-300">Cần xác thực output của connector và khả năng dữ liệu null trước khi sử dụng expression chuyển đổi.</p></div>
+          </div>
+        </div>
+      </details>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="bg-white max-w-4xl mx-auto mt-10 p-10 rounded-lg shadow-xl" data-aos="fade-right">
   <h2 class="text-2xl font-bold border-b pb-2 border-gray-200 mb-4">Kỹ năng chuyên môn</h2>
 
   <div class="grid grid-cols-2 gap-4 text-md">
@@ -736,6 +811,7 @@
         <h4 class="text-lg font-semibold mt-6 mb-2">🔗 Liên kết nhanh</h4>
         <ul class="flex flex-wrap gap-x-4 gap-y-1 text-md">
           <li class="w-1/2"><a href="#projects" class="hover:underline">Dự án</a></li>
+          <li class="w-1/2"><a href="#case-studies" class="hover:underline">Tình huống kỹ thuật</a></li>
           <li class="w-1/2"><a href="#skills" class="hover:underline">Kỹ năng</a></li>
           <li class="w-1/2"><a href="#contact" class="hover:underline">Liên hệ</a></li>
           <li class="w-1/2"><a href="#education" class="hover:underline">Học vấn</a></li>
