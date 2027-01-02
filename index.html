@@ -635,6 +635,13 @@
           <div><h4 class="font-bold">Likely cause</h4><p class="text-gray-600 dark:text-gray-300">The workload exceeds Dataverse service protection thresholds for request volume, concurrent requests, or execution time.</p></div>
           <div><h4 class="font-bold">Recommended resolution</h4><p class="text-gray-600 dark:text-gray-300">Honor the <code>Retry-After</code> response header, use exponential backoff where appropriate, reduce unnecessary calls, batch operations carefully, and control concurrency.</p></div>
           <div><h4 class="font-bold">Key takeaway</h4><p class="text-gray-600 dark:text-gray-300">Treat throttling as a signal to improve request behavior—not as an error to retry immediately in a tight loop.</p></div>
+          <div class="mt-4 border-t border-gray-200 dark:border-gray-600 pt-3">
+            <h4 class="font-bold text-sm mb-2">Microsoft Learn references</h4>
+            <ul class="list-disc list-inside space-y-1 text-sm">
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/developer/data-platform/api-limits?tabs=sdk" target="_blank" rel="noopener noreferrer">Service protection API limits (Dataverse)</a></li>
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/compose-http-requests-handle-errors#apply-retry-policies" target="_blank" rel="noopener noreferrer">Handle Web API errors and apply retry policies</a></li>
+            </ul>
+          </div>
         </div>
       </details>
     </article>
@@ -654,6 +661,14 @@
           <div><h4 class="font-bold">Likely cause</h4><p class="text-gray-600 dark:text-gray-300">The importing identity does not have the required privilege or record-level access to update the Connection Reference in the target environment.</p></div>
           <div><h4 class="font-bold">Recommended resolution</h4><p class="text-gray-600 dark:text-gray-300">Grant only the necessary privileges and record access, verify connection reference mappings and connection ownership, then retry the import using the intended deployment identity.</p></div>
           <div><h4 class="font-bold">Key takeaway</h4><p class="text-gray-600 dark:text-gray-300">A solution import can depend on both solution components and the target environment's security and connection configuration.</p></div>
+          <div class="mt-4 border-t border-gray-200 dark:border-gray-600 pt-3">
+            <h4 class="font-bold text-sm mb-2">Microsoft Learn references</h4>
+            <ul class="list-disc list-inside space-y-1 text-sm">
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-connection-reference" target="_blank" rel="noopener noreferrer">Use a connection reference in a solution</a></li>
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/powerapps/maker/data-platform/import-update-export-solutions" target="_blank" rel="noopener noreferrer">Import solutions and troubleshoot import issues</a></li>
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges" target="_blank" rel="noopener noreferrer">Security roles and privileges for Dataverse</a></li>
+            </ul>
+          </div>
         </div>
       </details>
     </article>
@@ -677,6 +692,14 @@
             <div><h4 class="font-bold">Recommended resolution</h4><p class="text-gray-600 dark:text-gray-300">Validate that content exists before conversion, handle empty values with a condition, and confirm the correct Dataverse column or action output is being referenced.</p></div>
             <div><h4 class="font-bold">Example guard</h4><pre class="bg-gray-900 text-green-300 rounded-lg p-3 overflow-x-auto text-xs"><code>not(empty(outputs('Get_file')?['body/documentbody']))</code></pre><p class="text-gray-500 dark:text-gray-400 text-xs mt-1">Adjust the action and property names to match the flow.</p></div>
             <div><h4 class="font-bold">Key takeaway</h4><p class="text-gray-600 dark:text-gray-300">Validate connector outputs and nullability before applying conversion expressions.</p></div>
+            <div class="mt-4 border-t border-gray-200 dark:border-gray-600 pt-3">
+              <h4 class="font-bold text-sm mb-2">Microsoft Learn references</h4>
+              <ul class="list-disc list-inside space-y-1 text-sm">
+                <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/azure/logic-apps/workflow-definition-language-functions-reference#base64tobinary" target="_blank" rel="noopener noreferrer">Workflow expression function: base64ToBinary()</a></li>
+                <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-automate/use-expressions-in-conditions" target="_blank" rel="noopener noreferrer">Use expressions in conditions (including empty())</a></li>
+                <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/developer/data-platform/attachment-annotation-files" target="_blank" rel="noopener noreferrer">Use file data with Attachment and Note records</a></li>
+              </ul>
+            </div>
           </div>
         </div>
       </details>
