@@ -512,6 +512,13 @@
           <div><h4 class="font-bold">Nguyên nhân có thể</h4><p class="text-gray-600 dark:text-gray-300">Khối lượng công việc vượt ngưỡng bảo vệ dịch vụ Dataverse về số lượng yêu cầu, yêu cầu đồng thời hoặc thời gian thực thi.</p></div>
           <div><h4 class="font-bold">Hướng xử lý đề xuất</h4><p class="text-gray-600 dark:text-gray-300">Tuân thủ header phản hồi <code>Retry-After</code>, áp dụng exponential backoff phù hợp, giảm các yêu cầu không cần thiết, cân nhắc batch và kiểm soát mức độ đồng thời.</p></div>
           <div><h4 class="font-bold">Bài học</h4><p class="text-gray-600 dark:text-gray-300">Xem throttling là tín hiệu cần tối ưu cách gửi yêu cầu, không nên gửi lại liên tục ngay lập tức trong vòng lặp.</p></div>
+          <div class="mt-4 border-t border-gray-200 dark:border-gray-600 pt-3">
+            <h4 class="font-bold text-sm mb-2">Tài liệu tham khảo Microsoft Learn</h4>
+            <ul class="list-disc list-inside space-y-1 text-sm">
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/developer/data-platform/api-limits?tabs=sdk" target="_blank" rel="noopener noreferrer">Giới hạn bảo vệ dịch vụ API Dataverse</a></li>
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/compose-http-requests-handle-errors#apply-retry-policies" target="_blank" rel="noopener noreferrer">Xử lý lỗi Web API và áp dụng chính sách retry</a></li>
+            </ul>
+          </div>
         </div>
       </details>
     </article>
@@ -531,6 +538,14 @@
           <div><h4 class="font-bold">Nguyên nhân có thể</h4><p class="text-gray-600 dark:text-gray-300">Danh tính thực hiện import không có privilege cần thiết hoặc không có quyền ở cấp bản ghi để cập nhật Connection Reference trong môi trường đích.</p></div>
           <div><h4 class="font-bold">Hướng xử lý đề xuất</h4><p class="text-gray-600 dark:text-gray-300">Cấp đúng privilege và quyền truy cập bản ghi cần thiết, kiểm tra mapping Connection Reference và chủ sở hữu connection, sau đó thử import lại bằng danh tính triển khai phù hợp.</p></div>
           <div><h4 class="font-bold">Bài học</h4><p class="text-gray-600 dark:text-gray-300">Import solution phụ thuộc cả component trong solution lẫn cấu hình bảo mật và connection của môi trường đích.</p></div>
+          <div class="mt-4 border-t border-gray-200 dark:border-gray-600 pt-3">
+            <h4 class="font-bold text-sm mb-2">Tài liệu tham khảo Microsoft Learn</h4>
+            <ul class="list-disc list-inside space-y-1 text-sm">
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-connection-reference" target="_blank" rel="noopener noreferrer">Sử dụng Connection Reference trong solution</a></li>
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/powerapps/maker/data-platform/import-update-export-solutions" target="_blank" rel="noopener noreferrer">Import solution và xử lý sự cố import</a></li>
+              <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges" target="_blank" rel="noopener noreferrer">Security role và privilege trong Dataverse</a></li>
+            </ul>
+          </div>
         </div>
       </details>
     </article>
@@ -554,6 +569,14 @@
             <div><h4 class="font-bold">Hướng xử lý đề xuất</h4><p class="text-gray-600 dark:text-gray-300">Kiểm tra dữ liệu có tồn tại trước khi chuyển đổi, xử lý giá trị rỗng bằng condition và xác nhận đang tham chiếu đúng cột Dataverse hoặc output của action.</p></div>
             <div><h4 class="font-bold">Ví dụ điều kiện kiểm tra</h4><pre class="bg-gray-900 text-green-300 rounded-lg p-3 overflow-x-auto text-xs"><code>not(empty(outputs('Get_file')?['body/documentbody']))</code></pre><p class="text-gray-500 dark:text-gray-400 text-xs mt-1">Điều chỉnh tên action và thuộc tính cho khớp với flow thực tế.</p></div>
             <div><h4 class="font-bold">Bài học</h4><p class="text-gray-600 dark:text-gray-300">Cần xác thực output của connector và khả năng dữ liệu null trước khi sử dụng expression chuyển đổi.</p></div>
+            <div class="mt-4 border-t border-gray-200 dark:border-gray-600 pt-3">
+              <h4 class="font-bold text-sm mb-2">Tài liệu tham khảo Microsoft Learn</h4>
+              <ul class="list-disc list-inside space-y-1 text-sm">
+                <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/azure/logic-apps/workflow-definition-language-functions-reference#base64tobinary" target="_blank" rel="noopener noreferrer">Hàm expression: base64ToBinary()</a></li>
+                <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-automate/use-expressions-in-conditions" target="_blank" rel="noopener noreferrer">Sử dụng expression trong Condition (bao gồm empty())</a></li>
+                <li><a class="text-blue-700 dark:text-blue-300 underline hover:text-blue-500" href="https://learn.microsoft.com/en-us/power-apps/developer/data-platform/attachment-annotation-files" target="_blank" rel="noopener noreferrer">Sử dụng dữ liệu tệp với bản ghi Attachment và Note</a></li>
+              </ul>
+            </div>
           </div>
         </div>
       </details>
